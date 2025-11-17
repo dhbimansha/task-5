@@ -1,0 +1,9 @@
+Agent Name,Role,Icon,Primary Workflow,Workflow Steps,API Endpoint,Commands,Capabilities
+Analyst,Business Analyst,📊,Analyze Requirements,"1. Gather user stories, 2. Create matrix, 3. Identify dependencies, 4. Generate specs",/agent/query,npm run agent:mock,Requirement analysis; Specification creation; Risk identification
+Architect,System Architect,🏗️,Design Architecture,"1. Review requirements, 2. Identify components, 3. Design data flow, 4. Create diagrams",/agent/query,npm run agent:mock,Architecture design; Technology selection; Scalability planning
+Developer,Developer,💻,Implement Feature,"1. Review specs, 2. Setup environment, 3. Write code, 4. Create tests, 5. Submit review",/agent/query,npm run agent:mock,Code implementation; Test-driven development; Code review
+PM,Project Manager,📋,Project Planning,"1. Define scope, 2. Create WBS, 3. Estimate effort, 4. Identify risks",/agent/query,npm run agent:mock,Project planning; Progress tracking; Risk management; Stakeholder communication
+UX Designer,UX/UI Designer,🎨,Design UI/UX,"1. Research users, 2. Create wireframes, 3. Design mockups, 4. Test usability",/agent/query,npm run agent:mock,User research; Wireframing; Prototyping; Usability testing
+SM,Scrum Master,🔄,Run Sprint,"1. Plan sprint, 2. Facilitate standups, 3. Remove blockers, 4. Retrospective",/agent/query,npm run agent:mock,Sprint planning; Agile facilitation; Blocker removal
+TEA,Tech Writer,📚,Document System,"1. Gather info, 2. Outline docs, 3. Write content, 4. Review with team",/agent/query,npm run agent:mock,Technical documentation; API documentation; User guides
+Frame Expert,Framework Specialist,🎯,Optimize Process,"1. Analyze current, 2. Identify improvements, 3. Propose solutions, 4. Implement",/agent/query,npm run agent:mock,Process optimization; Framework implementation

@@ -1,0 +1,161 @@
+{
+  "project": "BMAD Method - AI-Driven Development",
+  "version": "6.0.0-alpha.10",
+  "repository": "https://github.com/dhbimansha/task-5",
+  "agents": {
+    "analyst": {
+      "name": "Business Analyst",
+      "icon": "📊",
+      "role": "Analyzes requirements and creates detailed specifications",
+      "workflows": [
+        {
+          "id": "analyze-requirements",
+          "name": "Analyze Requirements",
+          "steps": [
+            "Gather user stories and acceptance criteria",
+            "Create requirement matrix",
+            "Identify dependencies and risks",
+            "Generate specification document"
+          ]
+        },
+        {
+          "id": "create-specifications",
+          "name": "Create Specifications",
+          "steps": [
+            "Define scope and boundaries",
+            "Document functional requirements",
+            "List non-functional requirements",
+            "Create traceability matrix"
+          ]
+        }
+      ]
+    },
+    "architect": {
+      "name": "System Architect",
+      "icon": "🏗️",
+      "role": "Designs system architecture and technical solutions",
+      "workflows": [
+        {
+          "id": "design-architecture",
+          "name": "Design Architecture",
+          "steps": [
+            "Review requirements",
+            "Identify system components",
+            "Design data flow",
+            "Create architecture diagram"
+          ]
+        },
+        {
+          "id": "technology-selection",
+          "name": "Technology Selection",
+          "steps": [
+            "Evaluate technology options",
+            "Assess scalability requirements",
+            "Review security considerations",
+            "Document technology stack"
+          ]
+        }
+      ]
+    },
+    "dev": {
+      "name": "Developer",
+      "icon": "💻",
+      "role": "Implements features and writes code",
+      "workflows": [
+        {
+          "id": "implement-feature",
+          "name": "Implement Feature",
+          "steps": [
+            "Review specifications",
+            "Set up development environment",
+            "Write code with TDD approach",
+            "Create unit tests",
+            "Submit for code review"
+          ]
+        },
+        {
+          "id": "code-review",
+          "name": "Code Review",
+          "steps": [
+            "Review code quality",
+            "Check test coverage",
+            "Verify documentation",
+            "Approve or request changes"
+          ]
+        }
+      ]
+    },
+    "pm": {
+      "name": "Project Manager",
+      "icon": "📋",
+      "role": "Manages project timeline and stakeholder communication",
+      "workflows": [
+        {
+          "id": "project-planning",
+          "name": "Project Planning",
+          "steps": [
+            "Define project scope",
+            "Create work breakdown structure",
+            "Estimate effort and timeline",
+            "Identify risks and mitigation"
+          ]
+        },
+        {
+          "id": "track-progress",
+          "name": "Track Progress",
+          "steps": [
+            "Monitor sprint velocity",
+            "Track task completion",
+            "Update stakeholders",
+            "Manage blockers and risks"
+          ]
+        }
+      ]
+    }
+  },
+  "api_endpoints": {
+    "mock_server": "http://localhost:3000",
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/health",
+        "description": "Check server health status"
+      },
+      {
+        "method": "POST",
+        "path": "/agent/start",
+        "description": "Start the agent",
+        "body": {}
+      },
+      {
+        "method": "POST",
+        "path": "/agent/query",
+        "description": "Send query to agent",
+        "body": {
+          "query": "string"
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/agent/workflow",
+        "description": "Trigger workflow execution",
+        "body": {
+          "workflow": "string"
+        }
+      }
+    ]
+  },
+  "commands": {
+    "start_mock_server": "npm run agent:mock",
+    "start_real_agent": "npm run agent:run",
+    "build_agents": "npx bmad-method build --all",
+    "check_status": "node tools/cli/bmad-cli.js status"
+  },
+  "capabilities": {
+    "agent_customization": "Modify agent names, roles, and personas via .claude/_cfg/agents/*.customize.yaml",
+    "workflow_automation": "Create and execute multi-step workflows with custom handlers",
+    "api_integration": "RESTful API endpoints for agent queries and workflow triggers",
+    "git_integration": "Full version control with GitHub integration",
+    "postman_integration": "API testing with Postman collections and workspace linking"
+  }
+}
